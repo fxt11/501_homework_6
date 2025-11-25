@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="menu_altimeter">Altimeter</string>
+    <string name="altimeter_title">Altitude Meter</string>
+    <string name="altitude_label">Altitude</string>
+    <string name="pressure_label">Pressure</string>
+    <string name="sensor_status">Checking sensor...</string>
+    <string name="sensor_available">Pressure sensor available</string>
+    <string name="sensor_not_available">No pressure sensor available</string>
+    <string name="fab_content_description">Floating action button</string>
+</resources>
